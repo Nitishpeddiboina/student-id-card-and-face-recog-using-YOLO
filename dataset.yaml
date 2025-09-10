@@ -1,0 +1,14 @@
+train: C:/Users/nitis/OneDrive/Documents/cspyolov8/train/images
+val: C:/Users/nitis/OneDrive/Documents/cspyolov8/valid/images
+test: C:/Users/nitis/OneDrive/Documents/cspyolov8/test/images   # If you have a test folder
+
+
+nc: 8
+names: ['22', 'Akash', 'Face', 'ID-Card-Face', 'Indrakarun', 'Nithin', 'nitish', 'vikram']
+
+roboflow:
+  workspace: objectdetection-mskbl
+  project: student-id_card-face-detection
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/objectdetection-mskbl/student-id_card-face-detection/dataset/1

@@ -1,0 +1,59 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.log
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# ========================
+# YOLOv8 / Ultralytics
+# ========================
+# YOLO training runs
+runs/
+results/
+
+# YOLO model weights
+*.pt
+*.onnx
+*.tflite
+*.engine
+*.weights
+
+# Dataset cache (Roboflow, YOLO cache)
+*.cache
+*.zip
+*.tar
+*.gz
+
+# ========================
+# OS / Editor files
+# ========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ========================
+# Project specific
+# ========================
+# Large raw datasets (keep configs, not raw image dumps)
+datasets/
+data/
